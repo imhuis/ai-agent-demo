@@ -2,7 +2,6 @@ from pydantic_ai import Agent
 from pydantic_ai.models.google import GoogleModel
 from dotenv import load_dotenv
 
-
 import tools
 
 load_dotenv()
